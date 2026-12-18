@@ -1,7 +1,7 @@
  
 <!-- Header Section -->
 <p align="center">
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=4000&pause=500&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Hello!+I'm+Okonkwo+Augustine;Cloud+%26+DevOps+Engineer" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=4000&pause=500&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Hello!+I'm+STANLEY OJEAWERE;Cloud+%26+DevOps+Engineer" alt="Typing SVG" />
 </p>
  
 <!-- Tools & Contributions Section -->
@@ -47,14 +47,8 @@ Let's build the future together!
 ## 📫 Let's Connect
 
 <p align="center">
- <a href="mailto:ekenedilichukwuaugustine@gmail.com?subject=Hello Augustine!"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/></a>
- <a href="https://www.linkedin.com/in/okaugustine/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/okaugustine007">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" alt="Twitter"/></a>
- <a href="https://www.youtube.com/channel/UCtSZDP-03YJkQgPbjXxlvIg" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white&style=for-the-badge" alt="YouTube"></a>
-<a href="https://sites.google.com/view/okaugustine/home?authuser=0" target="_blank">
-  <img src="https://img.shields.io/badge/Google%20Site-4285F4?logo=google&logoColor=white&style=for-the-badge" alt="Google Site"></a>
+ <a href="mailto:drstanleyo66@gmail.com?subject=Hello Augustine!"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/></a>
+ <a href="https://www.linkedin.com/in/drstanleyo66/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/></a>
 </p>
 
 --- 
@@ -74,20 +68,20 @@ Let's build the future together!
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Okaugustine&theme=darkhub&margin-w=15&margin-h=15)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=drstanleyo66-stack&theme=darkhub&margin-w=15&margin-h=15)
 
 ---
 
 ## 🚀 Top Contributed Repositories
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=okaugustine&layout=compact&theme=radical)](https://github.com/okaugustine?tab=repositories)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=drstanleyo66-stack&layout=compact&theme=radical)](https://github.com/drstanleyo66-stack?tab=repositories)
 
 
-[![Your Contributions](https://github-readme-stats.vercel.app/api?username=okaugustine&show_icons=true&theme=radical)](https://github.com/okaugustine)
+[![Your Contributions](https://github-readme-stats.vercel.app/api?username=drstanleyo66-stack&show_icons=true&theme=radical)](https://github.com/drstanleyo66-stack)
 
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=okaugustine&theme=radical" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=drstanleyo66-stack&theme=radical" alt="GitHub Streak" />
 
 
  
-![](https://komarev.com/ghpvc/?username=Okaugustine&color=blue)
+![](https://komarev.com/ghpvc/?username=drstanleyo66-stack&color=blue)
